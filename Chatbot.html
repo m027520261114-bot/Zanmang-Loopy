@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>잔망 루피</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>잔망 루피</h1>
+    <nav>
+      <ul>
+        <li><a href="Chatbot.html">챗봇물어보기</a></li>
+        <li><a href="#">여행지</a></li>
+        <li><a href="#">소개</a></li>
+        <li><a href="memo.html">방명록</a></li>
+      </ul>
+    </nav>
+    <button id="toggle-sidebar" style="position: absolute; right: 20px; top: 20px;">사용자 목록 접기/펴기</button>
+  </header>
+
+  <main>
+    <section class="featured-post">
+      <div class="post-info">
+        <h2>루피에 귀여움에 빠져보세요</h2>
+        <p>굉장히 귀여워요</p>
+      </div>
+    </section>
+
+    <div class="slideWrap">
+        <div class="slideshow">
+            <img src="./myImg/img1.jpg" alt="Featured Post 1">
+            <img src="./myImg/img2.jpg" alt="Featured Post 2">
+            <img src="./myImg/img3.jpg" alt="Featured Post 3">
+        </div>
+    </div>
+
+     <div class="post-form">
+        <h2>게시글 작성</h2>
+        <input type="text" id="post-title" placeholder="제목">
+        <textarea id="post-content" placeholder="내용"></textarea>
+        <button id="submit-btn">게시하기</button>
+      </div>
+  
+      <div id="post-container"></div>
+
+    <section class="blog-posts"></section>
+  </main>
+
+  <aside class="sidebar" id="sidebar">
+    <h2>Online Users</h2>
+    <ul id="online-users"></ul>
+  </aside>
+
+  <footer>
+    <p>&copy; 2023 여행 블로그. All rights reserved.</p>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
